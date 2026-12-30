@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Eliana Rosett</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="icon" type="image/jpeg" href="images/signature.jpg">
+</head>
+
+<body>
+    <div id="container">
+
+        <header>
+            <button id="menu-open" aria-controls="off-canvas-menu" aria-expanded="false">
+                ☰
+            </button>
+            <img class="signature" src="../images/signature490.jpg" width="490" height="293"
+                srcset="../images/signature980.jpg 2x" alt="ER star, artist signature">
+            <h1>Eliana Rosett</h1>
+
+
+
+            <!-- Dimmed Backdrop -->
+            <div id="backdrop" class="backdrop" hidden></div>
+
+            <!-- Off-Canvas Menu -->
+            <nav id="off-canvas-menu" class="off-canvas" aria-hidden="true">
+                <button id="menu-close" aria-label="Close menu">✕</button>
+                <ul>
+                    <li><a href="../index.html" id="home">Home</a></li>
+                    <li><a href="portfolio.html" id="portfolio">Portfolio</a>
+                        <button class="submenu-toggle" aria-expanded="false">
+                            <span class="arrow">▾</span>
+                        </button>
+                        <ul class="sub-menu" hidden>
+                            <li><a href="portfolio_pages/sculpture.html" id="sculpture">Sculpture</a></li>
+                            <li><a href="portfolio_pages/film.html" id="film">Film</a></li>
+                            <li><a href="portfolio_pages/photography.html" id="photography">Photography</a></li>
+                            <li><a href="portfolio_pages/other.html" id="other">Other</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="resume.html" id="resume">Resume</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <h2>Portfolio</h2>
+            <hr>
+
+            <div class="gallery">
+
+                <div class="poster">
+                    <h3><a href="portfolio_pages/sculpture.html">Sculpture</a></h3>
+                    <a href="portfolio_pages/sculpture.html"><img class="images"
+                            src="../images/sculpture/face3_490.jpg" width="490" height="549"
+                            srcset="../images/sculpture/face3_980.jpg 2x"
+                            alt="Colorful 'Face' Sculpture"></a>
+                </div>
+
+                <div class="poster">
+                    <h3><a href="portfolio_pages/film.html">Film</a></h3>
+                    <a href="portfolio_pages/film.html"><img class="images"
+                            src="../images/film490.jpg" width="490" height="549"
+                            srcset="../images/film980.jpg 2x"
+                            alt="Colorful 'Face' Sculpture"></a>
+                </div>
+
+                <div class="poster">
+                    <h3><a href="portfolio_pages/photography.html">Photography</a></h3>
+                    <a href="portfolio_pages/photography.html"><img class="images"
+                            src="../images/photography490.jpg" width="490" height="549"
+                            srcset="../images/photography980.jpg 2x"
+                            alt="Colorful 'Face' Sculpture"></a>
+                </div>
+
+                <div class="poster">
+                    <h3><a href="portfolio_pages/sculpture.html">Other...</a></h3>
+                    <a href="portfolio_pages/other.html"><img class="images"
+                            src="../images/other490.jpg" width="490" height="549"
+                            srcset="../images/other980.jpg 2x"
+                            alt="Colorful 'Face' Sculpture"></a>
+                </div>
+
+            </div>
+
+        </main>
+    </div>
+    <footer></footer>
+
+    <script src="../java_script.js"></script>
+</body>
+
+</html>
