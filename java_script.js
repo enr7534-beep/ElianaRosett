@@ -70,11 +70,13 @@ function makeSlideshow(boxId, path, imgList) {
     showSlide(0);
 }
 
+// Sculpture //
 makeSlideshow("#face-show", "../../images/sculpture/", ["face1", "face2", "face3", "face4"]);
 makeSlideshow("#octopus-show", "../../images/sculpture/", ["octopus1", "octopus2", "octopus3", "octopus4", "octopus5", "octopus6"]);
 makeSlideshow("#why-show", "../../images/sculpture/", ["why1", "why2", "why3"]);
 makeSlideshow("#things-show", "../../images/sculpture/", ["things1", "things2", "things3", "things4", "things5"]);
 makeSlideshow("#bored-show", "../../images/sculpture/", ["bored1", "bored2", "bored3", "bored4", "bored5"]);
+makeSlideshow("#blank-show", "../../images/sculpture/", ["blank1", "blank2"]);
 makeSlideshow("#yellow-show", "../../images/sculpture/", ["yellow1", "yellow2", "yellow3", "yellow4"]);
 makeSlideshow("#pink-show", "../../images/sculpture/", ["pink1", "pink2", "pink3"]);
 makeSlideshow("#green-show", "../../images/sculpture/", ["green1", "green2", "green2.1", "green3"]);

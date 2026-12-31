@@ -366,3 +366,49 @@ a.piece:hover img {
         text-align: left;
     }
 }
+
+/* photo-grid */
+.photo-grid {
+    column-count: 1;    /* phone */
+    column-gap: 1rem;
+    margin-bottom: 4rem;
+}
+
+.photo-grid img {
+    display: block;
+    width: 100%;
+    height: auto;       /* no cropping */
+    margin-bottom: 1rem;
+    break-inside: avoid;
+    cursor: zoom-in;
+}
+
+@media screen and (min-width: 900px) {
+    .photo-grid {
+        column-count: 3;
+    }
+    .photo-grid.josh {
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        column-gap: 1rem;
+    }
+    
+    .photo-grid.josh img {
+        grid-column: span 2;   /* each photo takes a third */
+    }
+    
+    .photo-grid.josh img:nth-child(4) {
+        grid-column: 2 / span 2; /* centers the bottom two */
+    }
+    .photo-grid.boston {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        column-gap: 1rem;
+    }
+
+        .photo-grid.boston img:nth-child(3) {
+        grid-column: 1 / -1;
+        width: 60%;              /* lower = smaller */
+        justify-self: center;    /* keeps it centered */
+    }
+}
